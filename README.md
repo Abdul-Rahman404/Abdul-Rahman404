@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Abdulrahman AKA SleepySOC
 
-### 🔐 Cybersecurity Student | 🛡️ SOC & Threat Hunting | 🧬 Reverse Engineering | 🦠 Malware Analyst | 🕵️ Digital Forensics
+### 🔐 Cybersecurity Student | 🛡️ SOC & Threat Hunting | 🧬 Reverse Engineering | 🦠 Malware Analyst | 🕵️ Digital Forensics | 🕷️ Exploit Development 
 
 I'm a **Cybersecurity student** with a strong interest in **Blue Team operations, Malware Analyst , Reverse Engineering, Threat Hunting, and Digital Forensics**.
 
